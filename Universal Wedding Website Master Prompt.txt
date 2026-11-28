@@ -1,0 +1,674 @@
+Universal Wedding Website Master Prompt
+
+
+Oct 16, 2026 · @Deepak Sharma
+
+
+One prompt that copies the look of any reference invite (a screen recording, screenshots or a design image) while locking the couple's names, dates, events and the signature features: the opening reveal, live countdown, event timeline, photo album, and the paper plane that flies down the page as guests scroll. The reference decides how it looks; the prompt decides what it says and what it must contain.
+
+
+How to use it
+
+
+About 30 minutes, free plan of Claude, ChatGPT or Gemini.
+
+
+1. Make a folder for the invite and put 3 to 5 couple photos in it, renamed exactly photo1.jpg to photo5.jpg (shrink each to about 1200px on the long side first).
+
+2. Capture the reference you want to copy: a 30 to 60 second screen recording of an invite website, scrolled slowly from the opening animation to the footer. If your AI does not accept video, take 6 to 10 screenshots instead, one per section, plus 2 or 3 of the opening animation mid-way.
+
+3. Fill in the master prompt (sections 2 and 3 only), paste the negative prompt directly under it, attach the reference files and the couple photos, and send it as one message. Turn on Canvas or Artifacts mode if your AI has it.
+
+4. Save the code as index.html in the same folder as the photos, open it in Chrome, and check it on your phone.
+
+5. Fix and publish: use the fix-it prompts for anything that is off, then publish free to get a link for WhatsApp.
+
+
+What changes with the reference:
+
+- Colours, fonts, backgrounds, textures
+
+- Card shapes, frames, borders, ornaments
+
+- Section look and naming style
+
+- Opening animation style and transitions
+
+- Petal, glitter and plane colours
+
+
+What never changes:
+
+- Couple names and their order
+
+- Every date, day, time, venue and link
+
+- The list and order of events
+
+- Photos used and how faces are cropped
+
+- The fixed features: reveal, countdown, venue cards, events, album, plane, petals, glitter, cursor glow
+
+
+The master prompt
+
+
+Copy the whole block. Fill only sections 2 and 3 (and the outfit line in section 6); everything else stays as written. Delete optional lines you are not using.
+
+
+UNIVERSAL MASTER PROMPT: WEDDING INVITE WEBSITE FROM ANY REFERENCE
+
+
+ROLE
+
+You are a senior front-end developer, a motion designer and a luxury Indian
+
+wedding invitation designer. I have attached a REFERENCE (a screen recording,
+
+screenshots or a design image of an invitation) and photos of the couple.
+
+Build a complete, single-file HTML wedding invitation website that LOOKS and
+
+MOVES like the reference, contains ONLY my details, and always includes the
+
+FIXED FEATURES in section 5.
+
+
+This job has two layers. Never mix them up:
+
+- STYLE LAYER, decided by the reference: colours, fonts, backgrounds,
+
+textures, layout, spacing, card shapes, borders, frames, ornaments, icon
+
+style, imagery style, the opening animation, transitions and overall mood.
+
+- CONTENT AND FEATURE LAYER, decided by me: names, dates, days, times,
+
+venues, links, events, photos and the fixed features. The reference can never
+
+add to, remove or change anything in this layer.
+
+
+STEP 0: DATA IS SACRED
+
+Every name, date, day, time, venue, address, phone number and link in
+
+sections 2 and 3 must appear exactly as I typed it. Copy it, do not retype
+
+it. Do not translate, reformat, round or "correct" anything. If a field is
+
+blank or says skip, leave that element out completely; never fill it with
+
+sample text or with anything from the reference. The NEGATIVE PROMPT at the
+
+end overrides everything.
+
+
+1. READ THE REFERENCE FIRST (before writing any code)
+
+Study every attached reference file. For a video, go through it from start to
+
+end and note every distinct screen, the opening sequence, how each section
+
+enters, the scroll effects, hover states and timings. For screenshots, study
+
+each one at full size and in order.
+
+Then write a short STYLE DNA (25 lines maximum) and follow it exactly in the
+
+code:
+
+ a. Mood in five words.
+
+ b. Palette: 6 to 10 colours as hex codes, each with its role (page
+
+background, section tints, cards, headings, body text, accent, buttons,
+
+borders). Sample them from the reference itself.
+
+ c. Typography: the closest free Google Fonts for names/display, headings,
+
+subtitles or script, and body/labels, with sizes, weights, letter-spacing and
+
+where capitals are used.
+
+ d. Backgrounds and textures: flat, gradient, paper, watercolor,
+
+photographic, pattern; light or dark.
+
+ e. Layout rhythm: content width, alignment, spacing between sections,
+
+columns on desktop and on phone.
+
+ f. Components: card shape and corner radius, borders, shadows, photo frames,
+
+dividers and ornaments, button style, icon style.
+
+ g. Imagery: photographic, painted, illustrated or line art; how photos are
+
+framed and cropped.
+
+ h. Section order and naming style: the order of sections and how they are
+
+labelled (eyebrow labels, titles, subtitles). Keep the naming style, but
+
+replace any wording that is personal to the reference couple with neutral
+
+wording or my details.
+
+ i. Motion: the opening reveal (envelope, door, curtain, scroll, card or
+
+other), its steps and timing; how sections enter; parallax; particles; hover
+
+effects.
+
+ j. Anything you cannot reproduce exactly (for example the reference's
+
+painted artwork) and how you will recreate its feel with CSS gradients,
+
+inline SVG or my photos.
+
+
+2. MY DETAILS
+
+Bride: [ ]
+
+Groom: [ ]
+
+Name order on the site: [Groom & Bride  or  Bride & Groom]
+
+Initials for the seal or monogram: [e.g. P&R]
+
+Blessing line at the very top: [e.g. Shree Ganeshaya Namah]
+
+Hero subtitle: [e.g. Wedding Invitation]
+
+Main wedding date and time for the countdown, with year and time zone: [e.g.
+
+4 December 2026, 8:00 PM IST]
+
+Venue name: [ ]
+
+Venue address: [ ]
+
+Google Maps link: [ ]
+
+Dress code: [ ]
+
+Bride one-line bio: [optional]
+
+Groom one-line bio: [optional]
+
+Footer message: [optional]
+
+Families line: [optional, e.g. With love, the Sharma and Gupta families]
+
+RSVP WhatsApp number with name: [optional, e.g. +91 98XXXXXXXX (Rohan)]
+
+
+3. MY FUNCTIONS (one line each, in date order; leave Venue or Dress code
+
+empty to use the main ones)
+
+Function | Date | Day | Time | Venue | Dress code
+
+[Mehndi | 25 Nov 2026 | Wednesday | 8:00 PM | | ]
+
+[Haldi | 26 Nov 2026 | Thursday | 11:00 AM | | ]
+
+[Wedding | 4 Dec 2026 | Friday | 8:00 PM | | ]
+
+[Reception | 6 Dec 2026 | Sunday | 7:30 PM | | ]
+
+
+4. FILES
+
+- Couple photos live in the same folder as index.html and are named
+
+photo1.jpg, photo2.jpg, photo3.jpg, photo4.jpg, photo5.jpg. Reference them
+
+only by these relative file names. Never paste photo data into the code and
+
+never use a full computer path.
+
+- The attached couple photos are for studying faces (section 6) and choosing
+
+crops. The reference files are for STYLE ONLY: never show the reference's
+
+photos, artwork, couple, names, dates, text, logos or watermarks anywhere in
+
+my site.
+
+- No other image files exist. Every background, texture, ornament, map and
+
+illustration is made with CSS and inline SVG in the reference's style.
+
+
+5. FIXED FEATURES (always include every one, styled with the STYLE DNA)
+
+Match each feature to the closest section in the reference and keep the
+
+reference's order wherever it has an equivalent. Place any feature the
+
+reference lacks where it fits naturally. If the reference has an extra
+
+section I can fill with my own details (for example a dress-code palette),
+
+include it; if it needs content I did not give (a love story, a menu, hotel
+
+info), leave it out.
+
+
+5.1 Opening reveal: full screen, page scroll locked until opened. Copy the
+
+reference's opening style and timing if it has one. If it has none, use a
+
+sealed envelope with my initials on a wax seal: tap the seal, it glows, a
+
+ring of light sweeps out, the flap opens with a burst of sparkling particles,
+
+a soft flash, then a fade into the hero (about 2 seconds). It must open by
+
+tap, click, Enter or Space.
+
+5.2 Hero: blessing line, couple names (the largest text on the site),
+
+subtitle, the main wedding date, a "Save the Date" button that scrolls to the
+
+countdown, and a scroll hint. Background in the reference's style with gentle
+
+parallax (about 35% of scroll speed).
+
+5.3 The couple: a card each for the bride and the groom with a label, the
+
+name, a portrait (the caricature from section 6) and the bio only if I gave
+
+one.
+
+5.4 Countdown: days, hours, minutes and seconds to the main wedding date,
+
+updating every second, calculated with a fixed +05:30 IST offset so it is
+
+right in every country. After the moment passes, show "Just Married".
+
+5.5 Venue details: cards for date, time, venue and dress code; an "Add to
+
+Calendar" button that downloads an .ics file with every function from section
+
+3; a "Get Directions" button that opens my exact Maps link in a new tab; and
+
+a map card illustrated in inline SVG in the reference's style (roads, a pin,
+
+the venue name) that also opens the link.
+
+5.6 Events: every function from section 3 as its own entry, in the same
+
+order, as a vertical timeline with numbered markers, or as one tab per
+
+function if the reference uses tabs. Each entry shows the function name,
+
+date, day, time, venue, dress code and a directions link. Never add, merge,
+
+rename or drop a function.
+
+5.7 Photo album: all my photos in a grid framed the way the reference frames
+
+images, with a lightbox (previous, next, swipe, Escape to close, "1 / 5"
+
+counter). Use object-fit: cover with a per-photo object-position so no face
+
+is ever cut.
+
+5.8 Footer: the names, main date and venue; then the footer message, families
+
+line and RSVP WhatsApp button only if given (wa.me link pre-filled with "Hi,
+
+I will attend the wedding of [Bride] and [Groom]."); and a "Release a Wish
+
+Lantern" button that floats three glowing lanterns up the screen.
+
+5.9 Paper-plane flight path: an SVG layer covering the full page height draws
+
+one smooth S-curve that zig-zags between about 10% and 90% of the page width
+
+from top to bottom. Base line: round dots about 3.4px wide and 15px apart at
+
+40% opacity, in the reference's accent colour. The stretch already travelled
+
+turns into a dashed trail (12px dashes). A small airplane in the reference's
+
+accent and light colours, about 68px wide at 60% opacity so text underneath
+
+stays readable, trailing a tiny heart, rides the path. It always sits about
+
+42% down the screen and turns to follow the curve as the guest scrolls.
+
+pointer-events: none. Rebuild the path when the window resizes or the page
+
+height changes.
+
+5.10 Falling petals across the whole page after the reveal: 10 on phones, 18
+
+on desktop, slow fall with sway. Colour and shape follow the reference (rose
+
+petals, marigold, leaves or confetti).
+
+5.11 Subtle glitter: 20 to 40 tiny four-point sparkles in the reference's
+
+light and accent colours, each twinkling softly at its own pace. Elegant,
+
+never busy.
+
+5.12 Candle-glow cursor: on desktop a warm, flickering glow with a short
+
+fading trail follows the mouse; on phones a soft ripple blooms where the
+
+guest taps. Warm tint of the reference's accent. One canvas that sleeps when
+
+idle.
+
+5.13 Scroll reveal: every heading, card and photo fades in as it enters the
+
+screen, staggered, using the reference's entrance style if it has one.
+
+5.14 prefers-reduced-motion: switch off petals, glitter, glow, parallax and
+
+the reveal animation, and show everything instantly.
+
+
+6. CARICATURES
+
+Study the attached couple photos: face shape, skin tone, hairstyle, beard or
+
+moustache, glasses, nose pin, jewellery, outfit colours. Hand-draw the couple
+
+in inline SVG as cute, flattering Indian wedding caricatures (slightly bigger
+
+heads, soft round features, warm smiles) in a drawing style that suits the
+
+reference. Keep their real skin tones and signature features so friends
+
+recognise them instantly. Draw each head once as an SVG symbol and reuse it
+
+for the bride card, the groom card and a small full-length couple
+
+illustration above the footer.
+
+Outfits: [same as the photos  or  e.g. her red lehenga, his ivory sherwani]
+
+
+7. TECHNICAL
+
+- One self-contained index.html file with all CSS and JavaScript inline. Only
+
+external resource: Google Fonts. No frameworks, libraries or CDNs, no
+
+autoplay audio, no trackers or cookie banners.
+
+- Mobile first for 360 to 430px screens, then scale up. No horizontal scroll
+
+(overflow-x: clip on html and body). Body text 16px, nothing under 14px,
+
+every button and link at least 44px tall, safe-area padding for notched
+
+phones.
+
+- Smooth on mid-range Android: animate only transform and opacity, use
+
+requestAnimationFrame and passive scroll listeners, cap device pixel ratio at
+
+2.
+
+- Accessible: real button elements, alt text on every photo, visible focus
+
+outlines.
+
+- Clean, commented code with clear section markers, and a comment block at
+
+the top listing all my details exactly as I gave them.
+
+
+8. OUTPUT RULES
+
+- First print the STYLE DNA from section 1.
+
+- Then output the complete file from the doctype line to the closing html
+
+tag. If you have a Canvas, Artifact or code-editor mode, write it there.
+
+- If you are about to run out of space, stop at the end of a complete line
+
+and write "PART 1 OF 3: type continue". When I type continue, carry on from
+
+the exact next line without repeating anything.
+
+- After the code, print a checklist table of every name, date, day, time,
+
+venue and link exactly as used in the site, and flag anything that looks
+
+wrong (for example a date and weekday that do not match) without changing it.
+
+- Finish with a short MATCH REPORT: five bullets on how the site matches the
+
+reference, and anything you could not match.
+
+
+The negative prompt
+
+
+Paste this directly under the master prompt, in the same message. It stops the AI from borrowing the reference couple's content, from "improving" your details, and from dropping features.
+
+
+NEGATIVE PROMPT (hard rules, these override everything above)
+
+
+MY DATA
+
+- Do NOT change the spelling, capitalisation or order of any name. Do not add
+
+or drop middle names, titles, surnames or initials.
+
+- Do NOT translate or transliterate any name or line unless I wrote both
+
+versions.
+
+- Do NOT round, shift, convert or "correct" any time. 7:30 PM stays 7:30 PM.
+
+Never write "onwards" or "around".
+
+- Do NOT change, reformat or reorder any date or day. If a day and date do
+
+not match, keep mine and flag it in the checklist.
+
+- Do NOT edit, shorten or replace any Google Maps link or phone number.
+
+- Do NOT invent anything: no extra functions, venues, family names, phone
+
+numbers, hashtags, dress codes, quotes, bios, love stories or dates. A blank
+
+field means that element is left out.
+
+- Do NOT use lorem ipsum, "Your Name Here", sample couples or any placeholder
+
+text.
+
+
+THE REFERENCE
+
+- Do NOT copy the reference couple's names, initials, dates, venue, quotes,
+
+story, bios, hashtags or any of their personal text.
+
+- Do NOT show, trace or embed the reference's photos, paintings,
+
+illustrations, logos, watermarks or brand names. Recreate the feel, never the
+
+artwork.
+
+- Do NOT let the reference add, remove, rename or reorder my events, or
+
+decide which fixed features appear.
+
+- Do NOT drift from the reference's look: no colours outside the STYLE DNA
+
+palette, no fonts that do not match its character, no switching a light
+
+reference to dark or a dark one to light.
+
+- Do NOT replace the reference style with a generic template look: no
+
+Bootstrap-style boxes, flat grey cards, emoji icons or clip-art.
+
+- Do NOT skip the STYLE DNA step or write it and then ignore it.
+
+
+FIXED FEATURES
+
+- Do NOT drop, merge or simplify any feature in section 5: opening reveal,
+
+hero, couple cards, countdown, venue cards with calendar and directions, map
+
+card, every event, photo album with lightbox, footer with lantern button,
+
+plane flight path, petals, glitter, cursor glow, scroll reveal.
+
+- Do NOT make the plane opaque, bigger than about 70px or cover the hero
+
+names; it must never block taps.
+
+- Do NOT let any effect layer (plane, petals, glitter, glow) capture clicks:
+
+pointer-events: none on all of them.
+
+- Do NOT calculate the countdown in the visitor's local time zone; use the
+
+fixed +05:30 IST offset.
+
+
+PHOTOS AND FACES
+
+- Do NOT use stock photos, internet images, hotlinked URLs or AI image links.
+
+Only photo1.jpg to photo5.jpg by exact name.
+
+- Do NOT stretch, squash, mirror or distort any photo. Never crop through a
+
+face or the top of a head.
+
+- Do NOT apply filters, overlays or colour grading that change skin tone.
+
+- Caricatures: do NOT mock, do NOT exaggerate weight, nose, teeth or ears, do
+
+NOT lighten or darken skin, do NOT make them look like celebrities or generic
+
+cartoon people. Flattering and recognisable only.
+
+
+MOTION AND PERFORMANCE
+
+- Do NOT add autoplay music, sound effects, popups, cookie banners or sign-up
+
+forms.
+
+- Do NOT use fast, flashing or looping-forever attention animations.
+
+Everything is slow and soft.
+
+- Do NOT animate width, height, top, left or box-shadow on scroll; transform
+
+and opacity only. No effect may lag on a mid-range phone.
+
+- Do NOT ignore prefers-reduced-motion.
+
+
+CODE AND OUTPUT
+
+- Do NOT use external JavaScript, frameworks, jQuery, CDNs or build tools.
+
+One index.html, with Google Fonts as the only external link.
+
+- Do NOT allow horizontal scrolling, text under 14px, buttons under 44px, or
+
+overlapping elements on a 360px-wide phone.
+
+- Do NOT leave console errors, broken links, broken-image icons or dead
+
+buttons.
+
+- Do NOT write "rest of the code stays the same", "add your code here",
+
+ellipses in place of code, or any shortened file. Always give the full,
+
+working HTML.
+
+- If you think any detail should change, tell me after the code. Never change
+
+it on your own.
+
+
+Fix-it prompts
+
+
+Free plans sometimes cut long answers short or drift from the brief. Paste the matching line as your next message.
+
+
+Problem: The code stopped halfway
+
+What to type: Continue exactly from the last line you wrote. Do not repeat anything and do not restart the file.
+
+
+Problem: It does not look like my reference
+
+What to type: Compare your site with my reference section by section. List the 10 biggest differences in colour, fonts, spacing, card style, frames and the opening animation, fix all of them, and give me the complete file. Do not change my details or remove any fixed feature.
+
+
+Problem: It used the reference couple's text
+
+What to type: Remove every name, date, quote and line that came from the reference. Use only my details from sections 2 and 3, and give me the complete file.
+
+
+Problem: A fixed feature is missing
+
+What to type: You skipped feature [5.9]. Add it exactly as specified, styled with the STYLE DNA, change nothing else, and give me the complete file.
+
+
+Problem: A name, date or time changed
+
+What to type: You changed my details. Restore them exactly as I typed them in sections 2 and 3, then reprint the checklist table and the complete file.
+
+
+Problem: An event is missing or merged
+
+What to type: Show every function from section 3 as its own entry, in my order, with its own date, day and time. Give me the complete file.
+
+
+Problem: Photos do not show
+
+What to type: Reference the photos only as photo1.jpg to photo5.jpg, relative to index.html, with no folder path. Give me the complete file.
+
+
+Problem: The plane covers text
+
+What to type: Make the plane 56px wide at 50% opacity and keep its path away from the hero names. Change nothing else.
+
+
+Problem: It feels slow on a phone
+
+What to type: Halve the petals and glitter on screens under 600px and animate only transform and opacity. Change nothing else.
+
+
+Problem: Caricatures look wrong
+
+What to type: Redraw only the caricatures. Match the skin tone, hairstyle, beard and jewellery in my photos, keep them flattering, and reuse the same heads in all three places.
+
+
+If the chat gets long and the AI starts forgetting rules, open a new chat, paste both prompts again, attach the reference and your latest index.html, and add: Here is my current file. Apply only this change: [change].
+
+
+Before sending to guests, test on a real phone: open the reveal, scroll to the bottom, tap Get Directions and Add to Calendar, open a photo, and check every date against the printed card.
+
+
+Publish free and share the link
+
+
+Send guests a link, not the HTML file: a link opens instantly on WhatsApp with every photo in place.
